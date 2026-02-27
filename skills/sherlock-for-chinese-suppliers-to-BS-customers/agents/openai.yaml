@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sherlock Supplier Background Search"
+  short_description: "Back-check Chinese suppliers with OSINT signals"
+  default_prompt: "Use $sherlock-for-chinese-suppliers-to-BS-customers to assess a supplier, infer product intent, and collect verifiable contacts."

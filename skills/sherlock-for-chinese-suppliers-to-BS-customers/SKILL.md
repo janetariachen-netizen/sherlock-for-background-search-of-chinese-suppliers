@@ -1,9 +1,9 @@
 ---
-name: sherlock-for-background-search-of-chinese-suppliers
+name: sherlock-for-chinese-suppliers-to-BS-customers
 description: Background-search suppliers/buyers with Sherlock-based OSINT and structured due diligence signals. Use when the user needs to back-check Chinese suppliers or procurement buyers, infer likely product intent, collect verifiable contact clues, and output a clear risk-oriented report that separates direct evidence from expanded leads.
 ---
 
-# Sherlock For Background Search Of Chinese Suppliers
+# Sherlock For Chinese Suppliers To BS Customers
 
 Execute supplier/buyer background checks with a two-pass method: strict evidence first, expanded intelligence second.
 

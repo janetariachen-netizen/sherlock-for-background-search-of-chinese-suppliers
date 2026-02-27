@@ -1,4 +1,4 @@
-# sherlock-for-background-search-of-chinese-suppliers
+# sherlock-for-chinese-suppliers-to-BS-customers
 
 A Codex Skill package for supplier background search workflows focused on Chinese suppliers and global buyers.
 
@@ -10,7 +10,7 @@ It operationalizes:
 
 ## Skill Location
 
-- `skills/sherlock-for-background-search-of-chinese-suppliers/`
+- `skills/sherlock-for-chinese-suppliers-to-BS-customers/`
 
 ## Acknowledgement
 
